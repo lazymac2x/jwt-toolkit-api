@@ -1,0 +1,13 @@
+{
+  "name": "@lazymac/jwt-toolkit-worker",
+  "version": "1.0.0",
+  "description": "Generate, validate, decode, refresh JWT tokens. JWKS management.",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  }
+}

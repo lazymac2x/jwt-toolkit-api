@@ -1,0 +1,8 @@
+name = "jwt-toolkit-worker"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+routes = [
+  { pattern = "api.lazy-mac.com/jwt-toolkit/*", zone_name = "lazy-mac.com" },
+  { pattern = "api.lazy-mac.com/jwt-toolkit", zone_name = "lazy-mac.com" }
+]
